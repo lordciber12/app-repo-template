@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">APP_NAME</title>
+  <desc id="d">ONE_LINE_PITCH_EN / ONE_LINE_PITCH_ES</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0.04"/></linearGradient>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <rect width="1200" height="300" rx="16" fill="#0d1117"/>
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#30363d"/>
+    <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+    <rect x="0" y="288" width="1200" height="12" fill="url(#g)"/>
+    <!-- logo mark -->
+    <rect x="60" y="60" width="140" height="140" rx="32" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <rect x="72" y="72" width="116" height="116" rx="24" fill="none" stroke="url(#g)" stroke-width="6"/>
+    <path d="M130 94 V138 M108 118 L130 142 L152 118" fill="none" stroke="#e6edf3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="104" y="156" width="52" height="8" rx="4" fill="url(#g)"/>
+    <!-- text -->
+    <text x="240" y="108" fill="#e6edf3" font-size="58" font-weight="700">APP_NAME</text>
+    <text x="242" y="152" fill="#e6edf3" font-size="24">ONE_LINE_PITCH_EN</text>
+    <text x="242" y="184" fill="#8b949e" font-size="22" font-style="italic">ONE_LINE_PITCH_ES</text>
+    <!-- chips -->
+    <rect x="242" y="214" width="190" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+    <text x="337" y="236" fill="#e6edf3" font-size="16" text-anchor="middle">PLATFORMS</text>
+    <rect x="444" y="214" width="110" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+    <text x="499" y="236" fill="#e6edf3" font-size="16" text-anchor="middle">VERSION</text>
+    <!-- download button -->
+    <rect x="880" y="110" width="280" height="64" rx="12" fill="#3fb950"/>
+    <path d="M912 128 V152 M902 143 L912 154 L922 143" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1050" y="149" fill="#ffffff" font-size="20" font-weight="700" text-anchor="middle">Download / Descargar</text>
+    <text x="1020" y="204" fill="#8b949e" font-size="14" text-anchor="middle">Free · Open source · Gratis · Código abierto</text>
+  </g>
+</svg>

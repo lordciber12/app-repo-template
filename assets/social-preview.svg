@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
+  <title id="t">APP_NAME</title>
+  <desc id="d">ONE_LINE_PITCH_EN / ONE_LINE_PITCH_ES. Illustrative mockup, not a real screenshot.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0.06"/></linearGradient>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <rect width="1280" height="640" fill="#0d1117"/>
+    <rect width="1280" height="640" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1280" height="10" fill="url(#g)"/>
+    <!-- left: text -->
+    <rect x="80" y="90" width="96" height="96" rx="24" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <rect x="90" y="100" width="76" height="76" rx="17" fill="none" stroke="url(#g)" stroke-width="5"/>
+    <path d="M128 118 V148 M113 134 L128 150 L143 134" fill="none" stroke="#e6edf3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="80" y="268" fill="#e6edf3" font-size="76" font-weight="700">APP_NAME</text>
+    <text x="82" y="322" fill="#e6edf3" font-size="30">ONE_LINE_PITCH_EN</text>
+    <text x="82" y="364" fill="#8b949e" font-size="26" font-style="italic">ONE_LINE_PITCH_ES</text>
+    <rect x="82" y="404" width="230" height="42" rx="21" fill="#161b22" stroke="#30363d"/>
+    <text x="197" y="432" fill="#e6edf3" font-size="20" text-anchor="middle">PLATFORMS</text>
+    <rect x="326" y="404" width="120" height="42" rx="21" fill="#161b22" stroke="#30363d"/>
+    <text x="386" y="432" fill="#e6edf3" font-size="20" text-anchor="middle">VERSION</text>
+    <rect x="82" y="478" width="360" height="72" rx="14" fill="#3fb950"/>
+    <path d="M114 498 V526 M102 515 L114 528 L126 515" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="302" y="522" fill="#ffffff" font-size="24" font-weight="700" text-anchor="middle">Download / Descargar</text>
+    <text x="470" y="520" fill="#8b949e" font-size="18">Free · Open source</text>
+    <text x="470" y="544" fill="#8b949e" font-size="18">Gratis · Código abierto</text>
+    <!-- right: illustrative window mockup -->
+    <rect x="720" y="110" width="480" height="380" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <path d="M720 124 a14 14 0 0 1 14 -14 H1186 a14 14 0 0 1 14 14 V156 H720 Z" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <circle cx="746" cy="133" r="7" fill="#f85149"/><circle cx="770" cy="133" r="7" fill="#d29922"/><circle cx="794" cy="133" r="7" fill="#3fb950"/>
+    <rect x="744" y="184" width="130" height="276" rx="8" fill="#0d1117" stroke="#30363d"/>
+    <rect x="758" y="204" width="90" height="12" rx="6" fill="url(#g)"/>
+    <rect x="758" y="234" width="70" height="10" rx="5" fill="#30363d"/>
+    <rect x="758" y="258" width="80" height="10" rx="5" fill="#30363d"/>
+    <rect x="758" y="282" width="60" height="10" rx="5" fill="#30363d"/>
+    <rect x="892" y="184" width="284" height="110" rx="8" fill="#0d1117" stroke="#30363d"/>
+    <rect x="910" y="204" width="160" height="14" rx="7" fill="#e6edf3" fill-opacity="0.85"/>
+    <rect x="910" y="234" width="240" height="10" rx="5" fill="#30363d"/>
+    <rect x="910" y="256" width="200" height="10" rx="5" fill="#30363d"/>
+    <rect x="892" y="310" width="136" height="150" rx="8" fill="#0d1117" stroke="#30363d"/>
+    <rect x="908" y="400" width="24" height="44" rx="4" fill="#22d3ee"/><rect x="942" y="370" width="24" height="74" rx="4" fill="#8b5cf6"/><rect x="976" y="336" width="24" height="108" rx="4" fill="#3fb950"/>
+    <rect x="1040" y="310" width="136" height="150" rx="8" fill="#0d1117" stroke="#30363d"/>
+    <circle cx="1108" cy="385" r="40" fill="none" stroke="url(#g)" stroke-width="12"/>
+    <text x="960" y="530" fill="#8b949e" font-size="16" text-anchor="middle">Illustrative mockup, not a real screenshot</text>
+    <text x="960" y="552" fill="#8b949e" font-size="16" text-anchor="middle">Mockup ilustrativo, no captura real</text>
+  </g>
+</svg>
