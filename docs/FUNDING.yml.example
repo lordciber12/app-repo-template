@@ -1,0 +1,8 @@
+# This file MUST live at .github/FUNDING.yml to take effect (GitHub reads it only from there).
+# The code sandbox cannot edit .github/, so copy it manually, via the GitHub web UI,
+# or with a connected-app step. Uncomment and fill the lines you have.
+# Este archivo DEBE estar en .github/FUNDING.yml para surtir efecto.
+#
+# github: lordciber12
+# ko_fi: KOFI_HANDLE
+# custom: ["PAYPAL_URL"]

@@ -1,0 +1,25 @@
+# Generic test workflow EXAMPLE. It is intentionally NOT under .github/.
+# To enable it in a new app: copy it to .github/workflows/tests.yml (web UI or a connected-app step),
+# then replace the "run" lines with the app's real install/test commands.
+# Ejemplo genérico de workflow de pruebas. NO está en .github/ a propósito.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Adapt to the app's language/toolchain (example: Python).
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Test
+        run: python -m unittest discover -v
