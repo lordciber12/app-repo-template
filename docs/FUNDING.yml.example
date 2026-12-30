@@ -1,8 +1,11 @@
 # This file MUST live at .github/FUNDING.yml to take effect (GitHub reads it only from there).
 # The code sandbox cannot edit .github/, so copy it manually, via the GitHub web UI,
-# or with a connected-app step. Uncomment and fill the lines you have.
+# or with a connected-app step (owner/Polsia).
 # Este archivo DEBE estar en .github/FUNDING.yml para surtir efecto.
 #
+# enable github: and ko_fi: lines only when SUPPORT_LINKS.md says operational
+# (habilita las lineas github: y ko_fi: solo cuando SUPPORT_LINKS.md diga operational)
+#
 # github: lordciber12
-# ko_fi: KOFI_HANDLE
-# custom: ["PAYPAL_URL"]
+# ko_fi: lordciber12
+custom: ["https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD"]

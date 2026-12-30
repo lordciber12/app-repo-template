@@ -5,9 +5,15 @@ Fuente única de los tres enlaces de donación. All optional for the visitor / t
 
 | Service | URL | Status |
 |---|---|---|
-| PayPal | TO BE FILLED | TO BE FILLED |
-| Ko-fi | TO BE FILLED | TO BE FILLED |
-| GitHub Sponsors | TO BE FILLED | TO BE FILLED |
+| PayPal | https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD | operational (public donate page verified loading 30 Dec 2026) |
+| Ko-fi | https://ko-fi.com/lordciber12 - page created, payout (PayPal) not yet connected: NOT yet operational | NOT yet operational |
+| GitHub Sponsors | https://github.com/sponsors/lordciber12 - application pending/not yet submitted: NOT yet operational | NOT yet operational |
 
-Status values: `TO BE FILLED`, `created`, `verified (link opens)`. Only mark `verified` after actually opening the link.
-Polsia fills these in a later change. / Polsia los completa en un cambio posterior.
+## Rule / Regla
+
+- **EN:** A link goes into a repo (README Support section and `.github/FUNDING.yml`) **only when its status is operational**. Do not publish links marked NOT yet operational.
+- **EN:** The owner/Polsia update this file when Ko-fi / GitHub Sponsors go live, and then update the repos.
+- **ES:** Un enlace entra en un repo (sección de apoyo del README y `.github/FUNDING.yml`) **solo cuando su estado es operational**. No publiques enlaces marcados NOT yet operational.
+- **ES:** El dueño/Polsia actualizan este archivo cuando Ko-fi / GitHub Sponsors estén activos, y luego actualizan los repos.
+
+Status values: `operational (...)`, `NOT yet operational`. Only mark `operational` after actually opening the link / solo tras abrir el enlace.

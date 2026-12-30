@@ -30,6 +30,20 @@ class CheckTemplateFilledTest(unittest.TestCase):
             self.assertEqual(c.scan(root), [("README.md", 2, token)])
             self.assertEqual(c.main([root]), 1)
 
+    def test_paypal_url_no_longer_a_placeholder(self):
+        # tokens are built by concatenation so this file does not match itself
+        self.assertNotIn("PAYPAL" + "_URL", c.ALL_TOKENS)
+        for token in ("KOFI" + "_URL", "SPONSORS" + "_URL"):
+            self.assertIn(token, c.ALL_TOKENS)
+
+    def test_support_and_funding_docs_excluded(self):
+        for rel in ("docs/SUPPORT_LINKS.md", "docs/FUNDING.yml.example"):
+            self.assertIn(rel, c.EXCLUDED_FILES)
+        with tempfile.TemporaryDirectory() as root:
+            self._write(root, "docs/SUPPORT_LINKS.md", "KOFI" + "_URL SPONSORS" + "_URL")
+            self._write(root, "docs/FUNDING.yml.example", "ko_fi: KOFI" + "_URL")
+            self.assertEqual(c.main([root]), 0)
+
 
 if __name__ == "__main__":
     unittest.main()
