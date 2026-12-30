@@ -21,8 +21,8 @@ Copy this list into the first issue (or a PR description) of every new app and t
 - [ ] Social preview uploaded **manually**: Settings > General > Social preview (the API cannot do it; convert `assets/social-preview.svg` to PNG/JPG first and check it). / Vista previa social subida a mano.
 - [ ] `LICENSE`, `SECURITY.md` and `CONTRIBUTING.md` present and filled in. / Archivos de licencia, seguridad y contribución completos.
 - [ ] Tests run, and the README states honestly what was and was not tested. / Pruebas ejecutadas y resultados declarados con honestidad.
-- [ ] Support section contains the 3 real links (PayPal, Ko-fi, GitHub Sponsors) from `docs/SUPPORT_LINKS.md`, each opened and working. / Sección de apoyo con los 3 enlaces reales de `docs/SUPPORT_LINKS.md`.
-- [ ] `.github/FUNDING.yml` created from `docs/FUNDING.yml.example` (the code sandbox cannot edit `.github/`: copy manually, via GitHub web, or a connected-app step). / `.github/FUNDING.yml` creado desde el ejemplo.
+- [ ] Support section: copy only the links marked operational in `docs/SUPPORT_LINKS.md` (never links marked NOT yet operational; delete the badge buttons of services not operational), each opened and working. / Sección de apoyo: copia solo los enlaces operational de `docs/SUPPORT_LINKS.md` (borra los botones de servicios no operativos).
+- [ ] Create `.github/FUNDING.yml` from `docs/FUNDING.yml.example`, with only the operational links (the code-task sandbox may block `.github/`; if so, it is added by the owner/Polsia via another route, e.g. GitHub web UI or a connected-app step). / Crear `.github/FUNDING.yml` desde el ejemplo con solo los enlaces operativos (si el sandbox bloquea `.github/`, lo añade el dueño/Polsia por otra vía).
 - [ ] Card added to the profile repo `lordciber12/lordciber12`: copy `assets/profile-card.svg` to its `assets/cards/` and add it to the README gallery. / Tarjeta añadida al repo de perfil.
 - [ ] No unverified claims anywhere (features, platforms, performance, security). / Sin afirmaciones no verificadas.
 - [ ] App included in the 9:00 report. / App incluida en el reporte de las 9:00.

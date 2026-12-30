@@ -1,7 +1,10 @@
 <!--
   TEMPLATE README. Replace every ALL-CAPS token (APP_NAME, APP_SLUG, ONE_LINE_PITCH_EN,
-  ONE_LINE_PITCH_ES, PLATFORMS, VERSION, ACCENT_COLOR, PAYPAL_URL, KOFI_URL, SPONSORS_URL)
+  ONE_LINE_PITCH_ES, PLATFORMS, VERSION, ACCENT_COLOR, KOFI_URL, SPONSORS_URL)
   and delete this comment. Then run:  python scripts/check_template_filled.py
+  Support buttons: the PayPal URL is already real. KOFI_URL and SPONSORS_URL stay as placeholders
+  until docs/SUPPORT_LINKS.md says that service is operational; then replace them. A button whose
+  service is NOT operational must be deleted from the app repo (never ship a dead link).
   Steps per new app: docs/LAUNCH_CHECKLIST.md
 -->
 <div align="center">
@@ -103,8 +106,9 @@ List what was **NOT** tested (OS versions, hardware, large inputs, accessibility
 
 If this app helped you, you can support its development. Totally optional.
 
+<!-- KOFI_URL and SPONSORS_URL stay as placeholders until docs/SUPPORT_LINKS.md marks them operational. -->
 <p align="center">
-  <a href="PAYPAL_URL"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white"></a>
+  <a href="https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white"></a>
   <a href="KOFI_URL"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Support-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white"></a>
   <a href="SPONSORS_URL"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -163,8 +167,9 @@ Lista lo que **NO** se probó (versiones de SO, hardware, entradas grandes, acce
 
 Si esta app te sirvió, puedes apoyar su desarrollo. Totalmente opcional.
 
+<!-- KOFI_URL and SPONSORS_URL stay as placeholders until docs/SUPPORT_LINKS.md marks them operational. -->
 <p align="center">
-  <a href="PAYPAL_URL"><img alt="Donar con PayPal" src="https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white"></a>
+  <a href="https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD"><img alt="Donar con PayPal" src="https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white"></a>
   <a href="KOFI_URL"><img alt="Apoyar en Ko-fi" src="https://img.shields.io/badge/Support-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white"></a>
   <a href="SPONSORS_URL"><img alt="Patrocinar en GitHub" src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
 </p>
